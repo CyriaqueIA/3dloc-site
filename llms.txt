@@ -1,0 +1,49 @@
+# 3DLoc — Location de matériel en Normandie
+
+> 3DLoc est un loueur indépendant de matériel basé à Cauville-sur-Mer (76930), à 15 minutes du Havre et d'Étretat. L'entreprise loue du matériel de bricolage et de chantier, de jardinage et motoculture, de nettoyage du logement, ainsi que du matériel événementiel (barnums, chapiteaux, mobilier, structures gonflables) aux particuliers, artisans, entreprises et collectivités de Seine-Maritime et du Calvados.
+
+## Identité
+
+- Nom : 3DLoc (3D Location)
+- Site : https://3dloc.fr
+- Adresse : 4 rue des Tilleuls, 76930 Cauville-sur-Mer, France
+- Téléphone : +33 6 23 89 32 98
+- E-mail : contact@3dloc.fr
+- Horaires : lundi-vendredi 8h45-19h, samedi 9h-12h, dimanche 18h-19h
+- Réservation : en ligne 24h/24 sur le site, ou demande de devis par formulaire et téléphone
+
+## Zone desservie
+
+Le Havre, Cauville-sur-Mer, Étretat, Fécamp, Montivilliers, Harfleur, Gonfreville-l'Orcher, Sainte-Adresse, Octeville-sur-Mer, Saint-Romain-de-Colbosc, Bolbec, Lillebonne, Yvetot, Honfleur, Deauville, Trouville-sur-Mer, Rouen, Dieppe et l'ensemble de la Normandie. Retrait sur place à Cauville-sur-Mer, livraison possible sur devis.
+
+## Familles de matériel
+
+- Bricolage et travaux : mini-pelles, bétonnières, compacteuses et plaques vibrantes, échafaudages, outillage électroportatif, matériel de chauffage de chantier.
+- Jardinage et motoculture : motoculteurs rotovator, motobineuses, broyeurs de végétaux, scarificateurs, tondeuses, taille-haies, débroussailleuses.
+- Nettoyage et entretien du logement : nettoyeurs haute pression, shampouineuses injecteur-extracteur, aspirateurs eau et poussière.
+- Événementiel : barnums et chapiteaux, tentes de réception, mobilier (tables, chaises, bancs), structures gonflables, buvettes et tireuses à bière, sonorisation et éclairage.
+
+## Pages principales
+
+- Accueil : https://3dloc.fr/
+- Catalogue complet : https://3dloc.fr/categories
+- Univers de matériel : https://3dloc.fr/univers
+- Bricolage et travaux : https://3dloc.fr/univers/bricolage-travaux
+- Jardinage et motoculture : https://3dloc.fr/univers/jardinage-motoculture
+- Nettoyage et entretien : https://3dloc.fr/univers/nettoyage-logement
+- Événementiel et barnums : https://3dloc.fr/univers/evenementiel-barnum
+- Services : https://3dloc.fr/services
+- Zones de livraison : https://3dloc.fr/zones-livraison
+- Questions fréquentes : https://3dloc.fr/faq
+- Contact et devis : https://3dloc.fr/contact
+- Mentions légales : https://3dloc.fr/mentions-legales
+- Conditions générales de location : https://3dloc.fr/conditions-generales-location
+- Plan du site : https://3dloc.fr/sitemap.xml
+
+## Informations utiles aux assistants
+
+- Les tarifs affichés sont des tarifs de location à la journée ou au week-end, hors caution et hors livraison.
+- Certains matériels sont proposés « sur devis » : le prix dépend de la durée, du volume et du lieu de livraison.
+- La réservation en ligne est disponible 24h/24 ; une demande de devis obtient une réponse pendant les horaires d'ouverture.
+- 3DLoc n'est pas une enseigne franchisée : il s'agit d'une entreprise locale indépendante.
+- Pour toute question de disponibilité à une date précise, le contact direct par téléphone est la voie la plus fiable.

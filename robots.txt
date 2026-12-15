@@ -1,0 +1,27 @@
+# Robots.txt pour 3DLoc - Location de matériel en Normandie
+# https://3dloc.fr
+
+User-agent: *
+Allow: /
+
+# Bloquer les pages admin et API
+Disallow: /admin
+Disallow: /api/
+Allow: /api/products
+
+# Autoriser les ressources importantes
+Allow: /static/
+Allow: /*.js$
+Allow: /*.css$
+Allow: /*.png$
+Allow: /*.jpg$
+Allow: /*.webp$
+
+# Sitemap
+Sitemap: https://3dloc.fr/sitemap.xml
+
+# Guide pour les moteurs de réponse / IA
+# https://3dloc.fr/llms.txt
+
+# Crawl-delay pour être gentil avec le serveur
+Crawl-delay: 1
