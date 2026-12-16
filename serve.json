@@ -1,0 +1,137 @@
+{
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "directoryListing": false,
+  "redirects": [
+    {
+      "source": "/bricolage",
+      "destination": "/univers/bricolage-travaux",
+      "type": 301
+    },
+    {
+      "source": "/Bricolage",
+      "destination": "/univers/bricolage-travaux",
+      "type": 301
+    },
+    {
+      "source": "/travaux",
+      "destination": "/univers/bricolage-travaux",
+      "type": 301
+    },
+    {
+      "source": "/Travaux",
+      "destination": "/univers/bricolage-travaux",
+      "type": 301
+    },
+    {
+      "source": "/jardinage",
+      "destination": "/univers/jardinage-motoculture",
+      "type": 301
+    },
+    {
+      "source": "/Jardinage",
+      "destination": "/univers/jardinage-motoculture",
+      "type": 301
+    },
+    {
+      "source": "/motoculture",
+      "destination": "/univers/jardinage-motoculture",
+      "type": 301
+    },
+    {
+      "source": "/Motoculture",
+      "destination": "/univers/jardinage-motoculture",
+      "type": 301
+    },
+    {
+      "source": "/nettoyage",
+      "destination": "/univers/nettoyage-logement",
+      "type": 301
+    },
+    {
+      "source": "/Nettoyage",
+      "destination": "/univers/nettoyage-logement",
+      "type": 301
+    },
+    {
+      "source": "/logement",
+      "destination": "/univers/nettoyage-logement",
+      "type": 301
+    },
+    {
+      "source": "/Logement",
+      "destination": "/univers/nettoyage-logement",
+      "type": 301
+    },
+    {
+      "source": "/les-indispensables",
+      "destination": "/univers/nettoyage-logement",
+      "type": 301
+    },
+    {
+      "source": "/Les-indispensables",
+      "destination": "/univers/nettoyage-logement",
+      "type": 301
+    },
+    {
+      "source": "/evenementiel",
+      "destination": "/univers/evenementiel-barnum",
+      "type": 301
+    },
+    {
+      "source": "/Evenementiel",
+      "destination": "/univers/evenementiel-barnum",
+      "type": 301
+    },
+    {
+      "source": "/mobilier",
+      "destination": "/univers/evenementiel-barnum",
+      "type": 301
+    },
+    {
+      "source": "/Mobilier",
+      "destination": "/univers/evenementiel-barnum",
+      "type": 301
+    },
+    {
+      "source": "/loisirs",
+      "destination": "/univers/evenementiel-barnum",
+      "type": 301
+    },
+    {
+      "source": "/Loisirs",
+      "destination": "/univers/evenementiel-barnum",
+      "type": 301
+    },
+    {
+      "source": "/barnum",
+      "destination": "/univers/evenementiel-barnum",
+      "type": 301
+    },
+    {
+      "source": "/Barnum",
+      "destination": "/univers/evenementiel-barnum",
+      "type": 301
+    },
+    {
+      "source": "/pack-soiree",
+      "destination": "/univers/evenementiel-barnum",
+      "type": 301
+    },
+    {
+      "source": "/Pack-soiree",
+      "destination": "/univers/evenementiel-barnum",
+      "type": 301
+    },
+    {
+      "source": "/univers/nettoyage",
+      "destination": "/univers/nettoyage-logement",
+      "type": 301
+    },
+    {
+      "source": "/equipements/nettoyage",
+      "destination": "/equipements/nettoyage-logement",
+      "type": 301
+    }
+  ]
+}
