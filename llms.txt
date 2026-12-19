@@ -6,15 +6,21 @@
 
 - Nom : 3DLoc (3D Location)
 - Site : https://3dloc.fr
-- Adresse : 4 rue des Tilleuls, 76930 Cauville-sur-Mer, France
+- Point de retrait et d'accueil : Rue Saint-Nicolas, 76930 Cauville-sur-Mer, France (sur rendez-vous)
 - Téléphone : +33 6 23 89 32 98
 - E-mail : contact@3dloc.fr
 - Horaires : lundi-vendredi 8h45-19h, samedi 9h-12h, dimanche 18h-19h
 - Réservation : en ligne 24h/24 sur le site, ou demande de devis par formulaire et téléphone
+- Catalogue : 172 équipements en location
+- Avis : note de 5/5 sur 42 avis Google (relevé du 15 décembre 2026)
 
 ## Zone desservie
 
-Le Havre, Cauville-sur-Mer, Étretat, Fécamp, Montivilliers, Harfleur, Gonfreville-l'Orcher, Sainte-Adresse, Octeville-sur-Mer, Saint-Romain-de-Colbosc, Bolbec, Lillebonne, Yvetot, Honfleur, Deauville, Trouville-sur-Mer, Rouen, Dieppe et l'ensemble de la Normandie. Retrait sur place à Cauville-sur-Mer, livraison possible sur devis.
+- Zone prioritaire (environ 30 km autour du dépôt, livraison en général sous 24 à 48 h) : Le Havre, Cauville-sur-Mer, Étretat, Fécamp, Montivilliers, Harfleur, Gonfreville-l'Orcher, Sainte-Adresse, Octeville-sur-Mer.
+- Zone étendue (livraison sur devis, en général sous 48 à 72 h) : Rouen, Dieppe, Honfleur, Deauville, Trouville-sur-Mer, Caen, Bolbec, Lillebonne, Pont-Audemer, Lisieux, Évreux.
+- Eure : livraison sur demande.
+- Retrait possible au dépôt de Cauville-sur-Mer, sur rendez-vous. 3DLoc n'a pas d'autre établissement : les pages de ville du site décrivent des zones de livraison.
+- Détail des zones : https://3dloc.fr/zones-livraison
 
 ## Familles de matériel
 
