@@ -48,7 +48,7 @@
 
 ## Informations utiles aux assistants
 
-- Les tarifs affichés sont des tarifs de location à la journée ou au week-end, hors caution et hors livraison.
+- Les tarifs affichés sont des tarifs TTC de location à la journée ou au week-end, hors caution et hors livraison.
 - Certains matériels sont proposés « sur devis » : le prix dépend de la durée, du volume et du lieu de livraison.
 - La réservation en ligne est disponible 24h/24 ; une demande de devis obtient une réponse pendant les horaires d'ouverture.
 - 3DLoc n'est pas une enseigne franchisée : il s'agit d'une entreprise locale indépendante.
