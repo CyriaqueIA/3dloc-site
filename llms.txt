@@ -17,7 +17,7 @@
 ## Zone desservie
 
 - Zone prioritaire (environ 30 km autour du dépôt, livraison en général sous 24 à 48 h) : Le Havre, Cauville-sur-Mer, Étretat, Fécamp, Montivilliers, Harfleur, Gonfreville-l'Orcher, Sainte-Adresse, Octeville-sur-Mer.
-- Zone étendue (livraison sur devis, en général sous 48 à 72 h) : Rouen, Dieppe, Honfleur, Trouville-sur-Mer, Bolbec, Lillebonne, Pont-Audemer, Lisieux, Évreux.
+- Zone étendue (livraison sur devis, en général sous 48 à 72 h) : Rouen, Dieppe, Honfleur, Bolbec, Lillebonne, Pont-Audemer, Lisieux, Évreux.
 - Eure : livraison sur demande.
 - Retrait possible au dépôt de Cauville-sur-Mer, sur rendez-vous. 3DLoc n'a pas d'autre établissement : les pages de ville du site décrivent des zones de livraison.
 - Détail des zones : https://3dloc.fr/zones-livraison
