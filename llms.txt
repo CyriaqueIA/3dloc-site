@@ -1,6 +1,6 @@
 # 3DLoc — Location de matériel en Normandie
 
-> 3DLoc est un loueur indépendant de matériel basé à Cauville-sur-Mer (76930), à 15 minutes du Havre et d'Étretat. L'entreprise loue du matériel de bricolage et de chantier, de jardinage et motoculture, de nettoyage du logement, ainsi que du matériel événementiel (barnums, chapiteaux, mobilier, structures gonflables) aux particuliers, artisans, entreprises et collectivités de Seine-Maritime et du Calvados.
+> 3DLoc est un loueur indépendant de matériel basé à Cauville-sur-Mer (76930), à 15 minutes du Havre et d'Étretat. L'entreprise loue du matériel de bricolage et de chantier, de jardinage et motoculture, de nettoyage du logement, ainsi que du matériel événementiel (barnums, chapiteaux, mobilier, structures gonflables) aux particuliers, artisans, entreprises et collectivités situés à moins d'environ 80 km du dépôt (Seine-Maritime, Eure et est du Calvados).
 
 ## Identité
 
@@ -17,8 +17,9 @@
 ## Zone desservie
 
 - Zone prioritaire (environ 30 km autour du dépôt, livraison en général sous 24 à 48 h) : Le Havre, Cauville-sur-Mer, Étretat, Fécamp, Montivilliers, Harfleur, Gonfreville-l'Orcher, Sainte-Adresse, Octeville-sur-Mer.
-- Zone étendue (livraison sur devis, en général sous 48 à 72 h) : Rouen, Dieppe, Honfleur, Bolbec, Lillebonne, Pont-Audemer, Lisieux, Évreux.
-- Eure : livraison sur demande.
+- Zone étendue (jusqu'à environ 80 km, livraison sur devis, en général sous 48 à 72 h) : Honfleur, Bolbec, Lillebonne, Pont-Audemer, Lisieux.
+- 3DLoc ne livre pas au-delà d'environ 80 km du dépôt.
+- Eure : Pont-Audemer et environs, sur devis.
 - Retrait possible au dépôt de Cauville-sur-Mer, sur rendez-vous. 3DLoc n'a pas d'autre établissement : les pages de ville du site décrivent des zones de livraison.
 - Détail des zones : https://3dloc.fr/zones-livraison
 
